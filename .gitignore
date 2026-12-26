@@ -1,0 +1,7 @@
+node_modules/
+tests/*.png
+tests/*.zip
+tests/*.webm
+tests/*.mp4
+tests/axe-report.json
+Kvitka.html

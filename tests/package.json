@@ -1,0 +1,15 @@
+{
+  "name": "kvitka-local-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Optional browser and game-state checks for Kvitka",
+  "scripts": {
+    "test": "node scenarios.cjs && node layout-test.cjs && node flow.cjs && node camera-test.cjs clip && node axe.cjs",
+    "offline": "node offline-test.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "jszip": "3.10.1",
+    "playwright": "1.62.1"
+  }
+}

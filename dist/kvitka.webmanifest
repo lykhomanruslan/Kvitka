@@ -1,0 +1,12 @@
+{
+  "name":"Kvitka · Daily missions",
+  "short_name":"Kvitka",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#fafafd",
+  "theme_color":"#ffffff",
+  "icons":[
+    {"src":"./assets/launcher.png","sizes":"512x512","type":"image/png"},
+    {"src":"./assets/launcher-small.png","sizes":"192x192","type":"image/png"}
+  ]
+}
