@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://lykhomanruslan.github.io/Kvitka/"><img src="docs/live-demo.svg" width="264" height="66" alt="Live Demo — try Kvitka in your browser"></a>
+  <br>
+  <sub>No sign-in required · Try a 12-second mission without a camera</sub>
+</p>
+
+<p align="center">
   <a href="#mobile"><b>Mobile</b></a> &nbsp; · &nbsp;
   <a href="#desktop"><b>Desktop</b></a> &nbsp; · &nbsp;
   <a href="#how-review-works"><b>How review works</b></a> &nbsp; · &nbsp;
@@ -17,7 +23,7 @@
 
 ![Three phone screens showing the mission catalog, a first-person dishwashing demo, and a reward of 120 tokens and 100 XP.](docs/play.webp)
 
-**Try it without a camera** &nbsp; Wash dishes → Try a 12-second demo → Start demo → Check with AI
+**[Try it without a camera](https://lykhomanruslan.github.io/Kvitka/)** &nbsp; Wash dishes → Try a 12-second demo → Start demo → Check with AI
 
 Let all three shots play. On a fresh profile, the balance climbs from **2,480 to 2,600**. Try **Chop vegetables** next to reach level 6, unlock **Sew a button** and collect the 100-token daily bonus.
 
@@ -70,7 +76,7 @@ With a 12-second demo and brightness 126, the screen shows **95%**. The two meas
 
 ![Phone setup screens showing how to fit the head mount, plan a dishwashing demonstration and review the three sample frames.](docs/setup.webp)
 
-1. Open Kvitka over HTTPS on a phone. Choose **Setup guide → Enable camera**. Center the phone horizontally in the mount with the rear camera facing out. Check that the view includes both hands and excludes other people and private details.
+1. Open [Kvitka](https://lykhomanruslan.github.io/Kvitka/) on a phone. Choose **Setup guide → Enable camera**. Center the phone horizontally in the mount with the rear camera facing out. Check that the view includes both hands and excludes other people and private details.
 2. Choose **Start mission** and review the three prompts. The camera gives you ten seconds to get ready. You can pause, resume, finish early or retake. Audio capture stays off.
 3. Choose **Save video** to download immediately or enable **Keep a copy on this device** before review. Kvitka keeps an approved clip in IndexedDB only if you opt in.
 4. Open **Profile → Saved clips → activity → View recording → Export sample**. The [exporter](dist/clips.js) bundles the original silent WebM or MP4 with `sample.json`.
